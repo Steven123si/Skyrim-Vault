@@ -1,0 +1,6 @@
+{
+  "name": "Skyrim Vault",
+  "description": "Bóveda y Creador de Personajes de Skyrim con temática Dark Fantasy, catálogo de razas y gestión de fichas en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

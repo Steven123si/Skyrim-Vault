@@ -1,0 +1,322 @@
+[
+  {
+    "id": "altmer",
+    "nombre": "Alto Elfo (Altmer)",
+    "nombreIngles": "High Elf",
+    "origen": "Islas Estivalia (Summerset Isles)",
+    "descripcion": "Los Altmer son los más dotados genéticamente en las artes arcanas de todas las razas de Tamriel. Tienen un afinidad natural con la magia y una reserva de Magia superior.",
+    "historia": "Orgullosos y cultos, consideran su linaje como la forma más pura de los antiguos Aldmer. Dominan las academias de magia y el Dominio de Aldmer.",
+    "poderRacial": {
+      "nombre": "Nacido Alto (Highborn)",
+      "efecto": "Regenera la Magia 10 veces más rápido durante 60 segundos.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Fortificar Magia",
+      "efecto": "+50 puntos adicionales de Magia máxima base."
+    },
+    "hechizoInicial": "Furia (Fury) + Llamas + Curación",
+    "bonificaciones": {
+      "Ilusión": 10,
+      "Alteración": 5,
+      "Conjuración": 5,
+      "Destrucción": 5,
+      "Restauración": 5,
+      "Encantamiento": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 150,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Mago Puro", "Mago de Batalla", "Invocador", "Ilusionista"]
+  },
+  {
+    "id": "argonian",
+    "nombre": "Argoniano",
+    "nombreIngles": "Argonian",
+    "origen": "Ciénaga Negra (Black Marsh)",
+    "descripcion": "Adaptados a los pantanos traicioneros de Ciénaga Negra, poseen una piel escamosa resistente a enfermedades y la capacidad de respirar bajo el agua.",
+    "historia": "Fieles a los misteriosos árboles Hist, son guerreros y guerrilleros formidables que han resistido invasiones durante milenios.",
+    "poderRacial": {
+      "nombre": "Piel de Hist (Histskin)",
+      "efecto": "Regenera la Salud 10 veces más rápido durante 60 segundos.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Respiración Acuática y Resistencia a Enfermedades",
+      "efecto": "Respirar indefinidamente bajo el agua y 50% de resistencia a todas las enfermedades."
+    },
+    "hechizoInicial": "Llamas + Curación",
+    "bonificaciones": {
+      "Ganzúa": 10,
+      "Robo": 5,
+      "Sigilo": 5,
+      "Armadura Ligera": 5,
+      "Alteración": 5,
+      "Restauración": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Ladrón Escurridizo", "Asesino Sombrío", "Mago de las Sombras", "Explorador"]
+  },
+  {
+    "id": "bosmer",
+    "nombre": "Elfo del Bosque (Bosmer)",
+    "nombreIngles": "Wood Elf",
+    "origen": "Valenwood",
+    "descripcion": "Los Bosmer son los mejores arqueros de Tamriel. Viven en armonía con la naturaleza bajo el Pacto Verde y poseen agilidad suprema.",
+    "historia": "Rechazan dañar la vegetación de sus bosques sagrados y confían en la caza, la artesanía en óseo y cuero, y la destreza con el arco.",
+    "poderRacial": {
+      "nombre": "Ordenar Animal (Command Animal)",
+      "efecto": "Convierte a un animal en un aliado fiel durante 60 segundos.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Resistencia a Veneno y Enfermedades",
+      "efecto": "50% de resistencia tanto a Venenos como a Enfermedades."
+    },
+    "hechizoInicial": "Llamas + Curación",
+    "bonificaciones": {
+      "Aquería": 10,
+      "Sigilo": 5,
+      "Ganzúa": 5,
+      "Robo": 5,
+      "Armadura Ligera": 5,
+      "Alquimia": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Arquero Furtivo (Stealth Archer)", "Ranger Cazador", "Alquimista", "Francotirador de las Sombras"]
+  },
+  {
+    "id": "breton",
+    "nombre": "Bretón",
+    "nombreIngles": "Breton",
+    "origen": "Roca Alta (High Rock)",
+    "descripcion": "Mestizos descendientes de humanos y elfos, los Bretones combinan una fuerte resistencia mágica con un instinto natural para las artes arcanas.",
+    "historia": "Cuna de caballeros, magos feudales y nobles cortesanos. Su resistencia natural los convierte en los cazadores de magos por excelencia.",
+    "poderRacial": {
+      "nombre": "Piel de Dragón (Dragonskin)",
+      "efecto": "Absorbe el 50% de la magia de los hechizos entrantes durante 60 segundos.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Resistencia Mágica",
+      "efecto": "25% de resistencia inherente a todos los hechizos y efectos mágicos."
+    },
+    "hechizoInicial": "Conjurar Familiar (Conjure Familiar) + Llamas + Curación",
+    "bonificaciones": {
+      "Conjuración": 10,
+      "Alquimia": 5,
+      "Alteración": 5,
+      "Ilusión": 5,
+      "Restauración": 5,
+      "Elocuencia": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Cazador de Magos (Spellsword)", "Nigromante", "Mago de Batalla", "Paladín Arcano"]
+  },
+  {
+    "id": "dunmer",
+    "nombre": "Elfo Oscuro (Dunmer)",
+    "nombreIngles": "Dark Elf",
+    "origen": "Morrowind",
+    "descripcion": "Piel de ceniza y ojos de fuego. Los Dunmer combinan un dominio mortífero de la magia de Destrucción por fuego con destreza sigilosa.",
+    "historia": "Tras la erupción de la Montaña Roja y el colapso del Tribunal, muchos Dunmer emigraron a Skyrim, enfrentando prejuicios pero manteniendo su feroz orgullo.",
+    "poderRacial": {
+      "nombre": "Ira del Ancestro (Ancestor's Wrath)",
+      "efecto": "Rodea al personaje en una tormenta de fuego que daña a enemigos cercanos por 8 pts/seg durante 60s.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Resistir Fuego",
+      "efecto": "50% de resistencia inherente al daño de Fuego."
+    },
+    "hechizoInicial": "Chispas (Sparks) + Llamas + Curación",
+    "bonificaciones": {
+      "Destrucción": 10,
+      "Alquimia": 5,
+      "Alteración": 5,
+      "Ilusión": 5,
+      "Armadura Ligera": 5,
+      "Sigilo": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Piromante", "Hoja Nocturna (Nightblade)", "Asesino Arcano", "Mago de Destrucción"]
+  },
+  {
+    "id": "imperial",
+    "nombre": "Imperial",
+    "nombreIngles": "Imperial",
+    "origen": "Cyrodiil",
+    "descripcion": "Nativos del próspero Imperio de Cyrodiil, son educados, diplomáticos y estrategas natos con gran aptitud para el combate disciplinado.",
+    "historia": "Fundadores del Imperio Septim y la Legión Imperial. Expertos en el uso del dinero, la elocuencia y tácticas defensivas.",
+    "poderRacial": {
+      "nombre": "Voz del Emperador (Voice of the Emperor)",
+      "efecto": "Calma a las personas cercanas durante 60 segundos, deteniendo los combates.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Suerte Imperial",
+      "efecto": "Encuentra más monedas de oro en todos los cofres y contenedores."
+    },
+    "hechizoInicial": "Llamas + Curación",
+    "bonificaciones": {
+      "Restauración": 10,
+      "Bloqueo": 5,
+      "Destrucción": 5,
+      "Encantamiento": 5,
+      "Armadura Pesada": 5,
+      "A Una Mano": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Paladín Sagrado", "Legionario Imperial", "Comerciante Caballero", "Mago de Guerra"]
+  },
+  {
+    "id": "khajiit",
+    "nombre": "Khajiita",
+    "nombreIngles": "Khajiit",
+    "origen": "Elsweyr",
+    "descripcion": "Raza felina de las arenas de Elsweyr. Sus garras afiladas y agilidad suprema los hacen depredadores sin igual en la oscuridad y el sigilo.",
+    "historia": "Famosos comerciante de caravanas, acróbatas y maestros de las artes furtivas. Resentidos por la guardia de la ciudad pero admirados en el mercado negro.",
+    "poderRacial": {
+      "nombre": "Ojo Nocturno (Night Eye)",
+      "efecto": "Concede visión nocturna clara durante 60 segundos.",
+      "recarga": "Uso ilimitado"
+    },
+    "pasiva": {
+      "nombre": "Garras Felinas",
+      "efecto": "Los ataques sin armas infligen 12 puntos de daño físico adicional."
+    },
+    "hechizoInicial": "Llamas + Curación",
+    "bonificaciones": {
+      "Sigilo": 10,
+      "Alquimia": 5,
+      "Arquería": 5,
+      "Ganzúa": 5,
+      "Robo": 5,
+      "A Una Mano": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Luchador Desarmado (Unarmed Monk)", "Asesino de la Hermandad Oscura", "Ladrón de Sombras", "Ranger Furtivo"]
+  },
+  {
+    "id": "nord",
+    "nombre": "Nórdico",
+    "nombreIngles": "Nord",
+    "origen": "Skyrim",
+    "descripcion": "Hijos de la helada provincia de Skyrim. Fuertes, fieros y leales, resisten el frío implacable y destacan con las armas de combate pesado.",
+    "historia": "Fundadores de los Capas de la Tormenta y guardianes de las tradiciones de los Sangre de Dragón (Dovahkiin) y los Barbas Grises.",
+    "poderRacial": {
+      "nombre": "Grito de Batalla (Battlecry)",
+      "efecto": "Hace que los enemigos cercanos huyan aterrorizados durante 30 segundos.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Resistir Escarcha",
+      "efecto": "50% de resistencia inherente al daño de Escarcha/Hielo."
+    },
+    "hechizoInicial": "Llamas + Curación",
+    "bonificaciones": {
+      "A Dos Manos": 10,
+      "Bloqueo": 5,
+      "Armadura Ligera": 5,
+      "A Una Mano": 5,
+      "Herrería": 5,
+      "Elocuencia": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Sangre de Dragón (Dovahkiin)", "Bárbaro Capa de la Tormenta", "Guerrero con Hacha a Dos Manos", "Vanguardia de Ysgramor"]
+  },
+  {
+    "id": "orc",
+    "nombre": "Orco (Orsimer)",
+    "nombreIngles": "Orc / Orsimer",
+    "origen": "Montañas de Wrothgar / Orsinium",
+    "descripcion": "Los orcos son los guerreros de choque y herreros más temidos de Tamriel. Portan armaduras pesadas con una brutalidad devastadora.",
+    "historia": "Fieles al dios Malacath, viven en fortalezas tribales aisladas rindiendo culto a la fuerza, el honor de batalla y la maestría en la forja.",
+    "poderRacial": {
+      "nombre": "Ira Berserker (Berserker Rage)",
+      "efecto": "Recibe la mitad del daño y realiza el doble de daño físico durante 60 segundos.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Maestría en Forja y Armadura",
+      "efecto": "Sinergia aumentada en herrería y eficacia de armaduras pesadas."
+    },
+    "hechizoInicial": "Llamas + Curación",
+    "bonificaciones": {
+      "Armadura Pesada": 10,
+      "Bloqueo": 5,
+      "Encantamiento": 5,
+      "A Una Mano": 5,
+      "Herrería": 5,
+      "A Dos Manos": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Berserker Indomable", "Gran Herrero de Guerra", "Tanque Inquebrantable", "Campeón de Malacath"]
+  },
+  {
+    "id": "redguard",
+    "nombre": "Guardia Rojo",
+    "nombreIngles": "Redguard",
+    "origen": "Hammerfell",
+    "descripcion": "Los guerreros más habilidosos de Tamriel. Poseen una agilidad con la espada legendaria y una constitución física invulnerable a la fatiga.",
+    "historia": "Procedentes del continente sumergido de Yokuda, rechazan la magia cobarde y confían en el acero, la velocidad y las simitarras bendecidas.",
+    "poderRacial": {
+      "nombre": "Subidón de Adrenalina (Adrenaline Rush)",
+      "efecto": "El Aguante se regenera 10 veces más rápido durante 60 segundos.",
+      "recarga": "1 vez al día"
+    },
+    "pasiva": {
+      "nombre": "Resistir Veneno",
+      "efecto": "50% de resistencia inherente al daño por Veneno."
+    },
+    "hechizoInicial": "Llamas + Curación",
+    "bonificaciones": {
+      "A Una Mano": 10,
+      "Alteración": 5,
+      "Arquería": 5,
+      "Bloqueo": 5,
+      "Destrucción": 5,
+      "Herrería": 5
+    },
+    "atributosBase": {
+      "salud": 100,
+      "magia": 100,
+      "aguante": 100
+    },
+    "estiloSugerido": ["Maestro Espadachín Dual", "Mercenario de Hammerfell", "Guerrero del Desierto", "Spellsword Ágil"]
+  }
+]

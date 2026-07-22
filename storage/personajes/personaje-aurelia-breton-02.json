@@ -1,0 +1,28 @@
+{
+  "id": "personaje-aurelia-breton-02",
+  "nombre": "Aurelia la Arcana",
+  "titulo": "Archimaga del Colegio de Winterhold",
+  "razaId": "breton",
+  "razaNombre": "Bretón",
+  "nivel": 38,
+  "faccion": "Colegio de Winterhold",
+  "piedraGuardian": "Piedra del Atronach",
+  "estiloJuego": "Mago de Batalla / Cazadora de Magos",
+  "salud": 200,
+  "magia": 450,
+  "aguante": 120,
+  "habilidades": {
+    "Conjuración": 95,
+    "Destrucción": 90,
+    "Alteración": 82,
+    "Encantamiento": 88,
+    "Restauración": 70
+  },
+  "armaPrincipal": "Báculo de Magnus",
+  "armaSecundaria": "Daga de Cristal del Drenaje de Magia",
+  "armadura": "Túnica de Archimago y Corona de Diademas",
+  "gritoFavorito": "Feim Zii Gron (Volverse Etéreo)",
+  "historiaLore": "Nacida en los salones nobles de Roca Alta, Aurelia emigró a Skyrim buscando los secretos ocultos bajo las ruinas heladas de Saarthal. Tras recuperar el Ojo de Magnus de las garras de Ancano, fue nombrada Archimaga. Invoca Dremoras de los planos de Oblivion mientras absorbe los hechizos enemigos con su piel de dragón.",
+  "creadoEn": "2026-07-21T10:15:00.000Z",
+  "actualizadoEn": "2026-07-22T08:00:00.000Z"
+}

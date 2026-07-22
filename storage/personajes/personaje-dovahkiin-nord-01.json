@@ -1,0 +1,28 @@
+{
+  "id": "personaje-dovahkiin-nord-01",
+  "nombre": "Ulfrich Sangre de Hielo",
+  "titulo": "El Sangre de Dragón de las Nieves",
+  "razaId": "nord",
+  "razaNombre": "Nórdico",
+  "nivel": 45,
+  "faccion": "Los Compañeros & Capas de la Tormenta",
+  "piedraGuardian": "Piedra del Guerrero",
+  "estiloJuego": "Vanguardia Dovahkiin (A Dos Manos)",
+  "salud": 320,
+  "magia": 150,
+  "aguante": 280,
+  "habilidades": {
+    "A Dos Manos": 92,
+    "Herrería": 88,
+    "Armadura Pesada": 85,
+    "Bloqueo": 74,
+    "Elocuencia": 60
+  },
+  "armaPrincipal": "Mandoble de Hueso de Dragón Legendario",
+  "armaSecundaria": "Arco de Ébano del Castigo",
+  "armadura": "Armadura Escamada de Dragón de la Forja Celestial",
+  "gritoFavorito": "Fus Ro Dah (Fuerza Implacable)",
+  "historiaLore": "Forjado en las gélidas cumbres de Cauce Boscoso y bendecido con el alma de los antiguos dragones. Ascendió como Heraldo de los Compañeros tras purificar la sangre de licántropo de Ysgramor. Blande el acero del norte para liberar Skyrim de la opresión imperial y detener la devoración de mundos de Alduin.",
+  "creadoEn": "2026-07-20T14:30:00.000Z",
+  "actualizadoEn": "2026-07-22T09:00:00.000Z"
+}
